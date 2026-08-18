@@ -11,6 +11,10 @@ En esta Wiki encontrarás la documentación general del proyecto, su arquitectur
 - [Visión General del Proyecto](Visión-General-del-Proyecto)
 - [Arquitectura y Diseño](Arquitectura-y-Diseño)
 - [Componentes y Tecnologías](Componentes-y-Tecnologías)
+- [DevOps y Automatización](DevOps-y-Automatización)
+- [Diagramas del Sistema](Diagramas-del-Sistema)
+- [Gestión de Requerimientos](Gestión-de-Requerimientos)
+- [Métricas de Calidad](Métricas-de-Calidad)
 
 ---
 
