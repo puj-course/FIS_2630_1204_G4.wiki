@@ -6,7 +6,7 @@ En esta Wiki encontrarás la documentación general del proyecto, su arquitectur
 
 ---
 
-## 🔗 Navegación rápida
+# Navegación rápida
 
 - [Visión General del Proyecto](Visión-General-del-Proyecto)
 - [Arquitectura y Diseño](Arquitectura-y-Diseño)
@@ -14,7 +14,7 @@ En esta Wiki encontrarás la documentación general del proyecto, su arquitectur
 
 ---
 
-## Estado actual
+# Estado actual
 
 El proyecto se encuentra actualmente en creación.
 
