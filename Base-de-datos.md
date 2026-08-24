@@ -1,6 +1,6 @@
 # Base de datos de SignIA
 
-En esta carpeta se encuentra la estructura inicial de la base de datos de SignIA. Para su desarrollo se utilizó PostgreSQL y, durante las pruebas, la base fue alojada en Neon.
+Se encuentra la estructura inicial de la base de datos de SignIA. Para su desarrollo se utilizó PostgreSQL y, durante las pruebas, la base fue alojada en Neon.
 
 Su función es almacenar la información necesaria para el funcionamiento de la aplicación: los usuarios registrados, las letras del alfabeto LSC, las sesiones de reconocimiento, los resultados obtenidos y el progreso de cada usuario.
 
